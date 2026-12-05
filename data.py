@@ -7,3 +7,9 @@ CADS_NUMBER_IS_SIX = 6
 
 TITLE_H1_TEXT_BOX = "Text Box"
 TITLE_H1_PRACTICE_FORM = "Practice Form"
+
+GENDER = {
+    'Male': 1,
+    'Female': 2,
+    'Other': 3,
+}
