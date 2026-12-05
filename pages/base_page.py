@@ -1,5 +1,8 @@
 from abc import ABC
 
+from selenium.webdriver.support.wait import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
 
 class BasePage(ABC):
 
@@ -20,3 +23,11 @@ class BasePage(ABC):
     def get_text(self, locator):
         element = self.driver.find_element(*locator)
         return element.text
+
+    def input(self, locator, value):
+        element = self.driver.find_element(*locator)
+        element.send_keys(value)
+
+    def click(self, locator):
+        element = self.driver.find_element(*locator)
+        element.click()
